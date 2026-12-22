@@ -1,0 +1,38 @@
+import enum
+
+
+class UserRole(str, enum.Enum):
+    ADMIN = "ADMIN"
+    AGENT = "AGENT"
+    CUSTOMER = "CUSTOMER"
+
+
+class TicketPriority(str, enum.Enum):
+    LOW = "LOW"
+    MEDIUM = "MEDIUM"
+    HIGH = "HIGH"
+    URGENT = "URGENT"
+
+
+class TicketStatus(str, enum.Enum):
+    NEW = "NEW"
+    OPEN = "OPEN"
+    IN_PROGRESS = "IN_PROGRESS"
+    WAITING_FOR_CUSTOMER = "WAITING_FOR_CUSTOMER"
+    RESOLVED = "RESOLVED"
+    CLOSED = "CLOSED"
+
+
+class ActivityAction(str, enum.Enum):
+    CREATED = "CREATED"
+    UPDATED = "UPDATED"
+    ASSIGNED = "ASSIGNED"
+    REASSIGNED = "REASSIGNED"
+    UNASSIGNED = "UNASSIGNED"
+    STATUS_CHANGED = "STATUS_CHANGED"
+    PRIORITY_CHANGED = "PRIORITY_CHANGED"
+    CATEGORY_CHANGED = "CATEGORY_CHANGED"
+    REPLIED = "REPLIED"
+    INTERNAL_NOTE_ADDED = "INTERNAL_NOTE_ADDED"
+    ATTACHMENT_ADDED = "ATTACHMENT_ADDED"
+    REOPENED = "REOPENED"
