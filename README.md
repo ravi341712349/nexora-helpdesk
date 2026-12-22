@@ -71,6 +71,8 @@ enterprise one/
 
 ## Local Setup (Windows PowerShell)
 
+Copy the example environment files for local use, and never commit real credentials, API keys, or `.env` files. Environment files are ignored by Git; only `.env.example` templates are tracked. The values in the examples and Docker Compose are for local development only—use unique, strong secrets in production. If a real credential was ever committed, rotate it; deleting it in a later commit does not remove it from Git history.
+
 ### 1. Start PostgreSQL
 
 **Option A — Docker Desktop (recommended on Windows):**
